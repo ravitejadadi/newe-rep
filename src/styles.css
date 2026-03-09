@@ -1,0 +1,173 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.hero-page {
+  position: relative;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(15, 12, 10, 0.55), rgba(15, 12, 10, 0.55)),
+    radial-gradient(circle at 88% 78%, rgba(237, 140, 43, 0.5), rgba(0, 0, 0, 0) 24%),
+    linear-gradient(120deg, #37342f, #836238 46%, #302824 88%);
+  overflow: hidden;
+}
+
+.hero-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.45) 0,
+    rgba(0, 0, 0, 0.45) 8px,
+    transparent 8px,
+    transparent 120px
+  );
+  opacity: 0.15;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.top-nav {
+  position: relative;
+  z-index: 2;
+  margin-top: 2.5rem;
+  width: 100%;
+  min-height: 3.2rem;
+  background: #b52a29;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5.5rem;
+}
+
+.brand {
+  letter-spacing: 0.55rem;
+  font-size: 1.7rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2.2rem;
+  margin: 0;
+  padding: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.book-btn {
+  border: 0;
+  background: #f4e9e5;
+  color: #8f1f20;
+  font-weight: 700;
+  padding: 0.55rem 1.6rem;
+  cursor: pointer;
+}
+
+.socials {
+  position: absolute;
+  top: 7rem;
+  right: 5.7rem;
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.85rem;
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  margin: 8rem auto 0;
+  text-align: center;
+  max-width: 900px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2rem, 4.7vw, 4rem);
+  line-height: 1.12;
+  margin-bottom: 1.5rem;
+}
+
+.logo-strip {
+  margin: 0 auto;
+  background: #b52a29;
+  width: fit-content;
+  padding: 0.5rem 2.2rem;
+  letter-spacing: 0.65rem;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: clamp(1.7rem, 3vw, 3rem);
+}
+
+.hero-content p {
+  font-size: 1.7rem;
+  margin-top: 1.8rem;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.cta-row {
+  margin-top: 4.2rem;
+  display: flex;
+  gap: 1.8rem;
+  justify-content: center;
+}
+
+.cta-row button {
+  background: #b52a29;
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.95rem 1.25rem;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .top-nav {
+    padding: 0.8rem 1.25rem;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 0;
+  }
+
+  .brand {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links {
+    gap: 1rem;
+    font-size: 0.85rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .book-btn {
+    margin-inline: auto;
+  }
+
+  .socials {
+    right: 1.2rem;
+    top: auto;
+    bottom: 1rem;
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+    padding: 0 1rem;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2.5rem;
+  }
+}
